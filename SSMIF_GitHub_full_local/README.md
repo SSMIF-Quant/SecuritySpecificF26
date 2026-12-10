@@ -95,6 +95,3 @@ See the handover document for proposed Spring 2027 research. Priorities include 
 
 Keep the v0.3 notebook and source CSVs unchanged as a reference. Save future experiments under new versioned filenames and document changes to data, assumptions, parameters and results.
 
-## GitHub workflow
-
-Preserve the baseline on `main`, tag it `v0.3`, and use separate branches and pull requests for future experiments. Suggested branches: `research/alpha-decay`, `research/multi-sector`, `research/optimization`, `research/walk-forward`. Document changes to data, assumptions and results.
