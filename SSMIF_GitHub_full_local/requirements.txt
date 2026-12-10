@@ -1,0 +1,11 @@
+# Reference Python: 3.13.5
+# Direct analysis and notebook execution dependencies; not a full transitive lockfile.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+statsmodels==0.14.6
+matplotlib==3.10.8
+ipython==9.14.0
+ipykernel==7.2.0
+notebook==7.5.3
+nbconvert==7.17.1
