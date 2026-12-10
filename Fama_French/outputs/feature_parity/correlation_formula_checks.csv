@@ -1,0 +1,25 @@
+cell,formula,n,referenced_series,displayed_pair,label_mismatch,stored,recomputed,passed
+E74,"=CORREL('Factor Data'!K2:K73,'Factor Data'!I2:I73)",72,LIQ / MOM,MOM / LIQ,False,-0.06885867534,-0.0688586753369257,True
+B75,"=CORREL('Factor Data'!J2:J80,'Factor Data'!I2:I80)",79,BAB / MOM,BAB / MOM,False,0.1553557029,0.15535570288300368,True
+D75,"=CORREL('Factor Data'!H2:H80,'Factor Data'!J2:J80)",79,QMJ / BAB,BAB / QMJ,False,0.3265614502,0.32656145020004623,True
+E75,"=CORREL('Factor Data'!J2:J73,'Factor Data'!K2:K73)",72,BAB / LIQ,BAB / LIQ,False,-0.007053164609,-0.007053164609394174,True
+B76,"=CORREL('Factor Data'!H2:H80,'Factor Data'!I2:I80)",79,QMJ / MOM,QMJ / MOM,False,0.008672090468,0.008672090468341158,True
+C76,"=CORREL('Factor Data'!H2:H80,'Factor Data'!J2:J80)",79,QMJ / BAB,QMJ / BAB,False,0.3265614502,0.32656145020004623,True
+B77,"=CORREL('Factor Data'!H3:H81,'Factor Data'!I3:I81)",78,QMJ / MOM,LIQ / MOM,True,0.01821424234,0.018214242338023608,True
+C77,"=CORREL('Factor Data'!H3:H81,'Factor Data'!J3:J81)",78,QMJ / BAB,LIQ / BAB,True,0.3401220588,0.3401220587943448,True
+D77,"=CORREL('Factor Data'!K2:K73,'Factor Data'!H2:H73)",72,LIQ / QMJ,LIQ / QMJ,False,-0.2345033216,-0.23450332163031598,True
+B78,"=CORREL('Factor Data'!H4:H82,'Factor Data'!I4:I82)",77,QMJ / MOM,VOL / MOM,True,0.01775339216,0.017753392159748752,True
+C78,"=CORREL('Factor Data'!H4:H82,'Factor Data'!J4:J82)",77,QMJ / BAB,VOL / BAB,True,0.3384176661,0.33841766613154817,True
+D78,"=CORREL('Factor Data'!L3:L80,'Factor Data'!H3:H80)",78,VOL_Custom / QMJ,VOL / QMJ,True,-0.3194836002,-0.31948360016249755,True
+B79,"=CORREL('Factor Data'!H5:H83,'Factor Data'!I5:I83)",76,QMJ / MOM,TUR / MOM,True,-0.01325908928,-0.013259089284896988,True
+C79,"=CORREL('Factor Data'!H5:H83,'Factor Data'!J5:J83)",76,QMJ / BAB,TUR / BAB,True,0.4258986015,0.42589860153156067,True
+E82,"=CORREL('Regression Data'!$K$3:$K$73,
+        'Regression Data'!$H$3:$H$73)",71,QMJ / RMW,None / None,False,0.6946818955,0.6946818954852846,True
+E83,"=CORREL('Regression Data'!$K$3:$K$73,
+        'Regression Data'!$I$3:$I$73)",71,QMJ / CMA,None / None,False,0.3211649153,0.3211649153323733,True
+E84,"=CORREL('Regression Data'!$L$3:$L$73,
+        'Regression Data'!$M$3:$M$73)",71,MOM / BAB,None / None,False,0.2305806756,0.2305806756029864,True
+E85,"=CORREL('Regression Data'!$M$3:$M$73,
+        'Regression Data'!$E$3:$E$73)",71,BAB / Mkt_RF,None / None,False,0.01894030616,0.018940306158075258,True
+E86,"=CORREL('Regression Data'!$N$3:$N$73,
+        'Regression Data'!$J$3:$J$73)",71,LIQ / VOL,None / None,False,0.3035764733,0.3035764733025055,True

@@ -1,0 +1,12 @@
+{
+  "primary_start": "2020-02",
+  "primary_end": "2025-12",
+  "primary_n": 71,
+  "common_start": "2020-02",
+  "common_end": "2025-12",
+  "common_n": 71,
+  "excluded_workbook_signal_months": [
+    "2026-09"
+  ],
+  "extension_status": "No longer complete common sample is supported by the available liquidity observations."
+}

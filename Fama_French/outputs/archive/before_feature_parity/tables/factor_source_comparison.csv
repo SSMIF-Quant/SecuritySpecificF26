@@ -1,0 +1,11 @@
+factor,overlap_n,max_absolute_difference,mean_absolute_difference,source
+Mkt_RF,79,0.0001,1.26582278481e-06,"official French CSV, percent divided by 100; downloaded snapshot"
+SMB,79,0.0003,3.79746835443e-06,"official French CSV, percent divided by 100; downloaded snapshot"
+HML,79,1.38777878078e-17,1.17478108816e-18,"official French CSV, percent divided by 100; downloaded snapshot"
+RMW,79,0.0002,2.53164556962e-06,"official French CSV, percent divided by 100; downloaded snapshot"
+CMA,79,0.0007,8.86075949367e-06,"official French CSV, percent divided by 100; downloaded snapshot"
+RF,79,8.67361737988e-19,1.31751150074e-19,"official French CSV, percent divided by 100; downloaded snapshot"
+BAB,79,4.85722573274e-16,2.27126631058e-17,"AQR USA column, decimal storage verified using percentage cell format"
+QMJ,79,2.77555756156e-16,2.37592098389e-17,"AQR USA column, decimal storage verified using percentage cell format"
+MOM,79,0,0,"French monthly block only, percent divided by 100; -99.99/-999 missing"
+LIQ,72,0.00157417,7.59425e-05,"Pástor–Stambaugh fourth column LIQ_V; decimal, -99 missing; data\raw\updates\liquidity.txt"

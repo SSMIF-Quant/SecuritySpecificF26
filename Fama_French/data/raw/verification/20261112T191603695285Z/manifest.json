@@ -1,0 +1,560 @@
+{
+  "snapshot": "20261112T191603695285Z",
+  "retrieved_utc": "2026-11-12T19:16:08.223780+00:00",
+  "sources": {
+    "official_ff5": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+      "parameters": null,
+      "retrieved_utc": "2026-11-12T19:16:03.696723+00:00",
+      "http_status": 200,
+      "resolved_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\ff5.csv.response",
+      "response_sha256": "17d7a575e71d6764a70ddec3f8d887756c0eebf3a60f64d6ba95d2adde3fed26",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\ff5.csv",
+      "sha256": "0028f2f3b9f634c34a2bdc0e67dc1e6fc22a2ef18b77177a7926635a785330dd",
+      "retrieval_status": "retrieved"
+    },
+    "official_mom": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip",
+      "parameters": null,
+      "retrieved_utc": "2026-11-12T19:16:03.697044+00:00",
+      "http_status": 200,
+      "resolved_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\mom.csv.response",
+      "response_sha256": "27ed60e5b2caa9ea334a261cddfa864a9926f6bf45e9677c95dfd835c5abb315",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\mom.csv",
+      "sha256": "81ff7cab5517159daa5a66c83fd90d4076a0864be2d5fef179719c0f9049a8cb",
+      "retrieval_status": "retrieved"
+    },
+    "official_bab": {
+      "url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Betting-Against-Beta-Equity-Factors-Monthly.xlsx",
+      "parameters": null,
+      "retrieved_utc": "2026-11-12T19:16:03.697225+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Betting-Against-Beta-Equity-Factors-Monthly.xlsx",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\bab.xlsx",
+      "response_sha256": "9f4ee5eb1dfc28ea81479228bf650ce0dff74a933c806735a36500cf72aeeca0",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\bab.xlsx",
+      "sha256": "9f4ee5eb1dfc28ea81479228bf650ce0dff74a933c806735a36500cf72aeeca0",
+      "retrieval_status": "retrieved"
+    },
+    "official_qmj": {
+      "url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Quality-Minus-Junk-Factors-Monthly.xlsx",
+      "parameters": null,
+      "retrieved_utc": "2026-11-12T19:16:03.697406+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Quality-Minus-Junk-Factors-Monthly.xlsx",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\qmj.xlsx",
+      "response_sha256": "d26f09cd8f58977f478e8fb298d22b1efe2d262c5f4a3a21b8ec112e041d6fbf",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\qmj.xlsx",
+      "sha256": "d26f09cd8f58977f478e8fb298d22b1efe2d262c5f4a3a21b8ec112e041d6fbf",
+      "retrieval_status": "retrieved"
+    },
+    "official_liq": {
+      "url": "https://faculty.chicagobooth.edu/-/media/faculty/lubos-pastor/data/liq_data_1962_2025.txt",
+      "parameters": null,
+      "retrieved_utc": "2026-11-12T19:16:04.156776+00:00",
+      "http_status": 200,
+      "resolved_url": "https://faculty.chicagobooth.edu/-/media/faculty/lubos-pastor/data/liq_data_1962_2025.txt",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\liq.txt",
+      "response_sha256": "a7aaa9a04de6ee566fef6afe627e5a167fcb1bc3da85575914154d05a464336a",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\liq.txt",
+      "sha256": "a7aaa9a04de6ee566fef6afe627e5a167fcb1bc3da85575914154d05a464336a",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_AAPL": {
+      "url": "https://api.nasdaq.com/api/quote/AAPL/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.157900+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\AAPL_history.json",
+      "response_sha256": "dff1917ba5c4fff25a626a3b046e1b170e7599041a6ada9661a305fb3ced1aba",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\AAPL_history.json",
+      "sha256": "dff1917ba5c4fff25a626a3b046e1b170e7599041a6ada9661a305fb3ced1aba",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_AAPL": {
+      "url": "https://api.nasdaq.com/api/quote/AAPL/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.538500+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/AAPL/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\AAPL_dividends.json",
+      "response_sha256": "81264449c8c5fce499c35323e6d3833592568544fbeb1dd3772fcb68da35960f",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\AAPL_dividends.json",
+      "sha256": "81264449c8c5fce499c35323e6d3833592568544fbeb1dd3772fcb68da35960f",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_MSFT": {
+      "url": "https://api.nasdaq.com/api/quote/MSFT/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.609818+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\MSFT_history.json",
+      "response_sha256": "6fa4bc471762bd7a2c84e5581795729db83f14124216c9e7f19ec8af6836f641",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\MSFT_history.json",
+      "sha256": "6fa4bc471762bd7a2c84e5581795729db83f14124216c9e7f19ec8af6836f641",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_MSFT": {
+      "url": "https://api.nasdaq.com/api/quote/MSFT/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.612721+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/MSFT/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\MSFT_dividends.json",
+      "response_sha256": "98abffe6e0c27f9f2e0e7167801c01188d22e95caee906b3334f8f0bfe9e4db3",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\MSFT_dividends.json",
+      "sha256": "98abffe6e0c27f9f2e0e7167801c01188d22e95caee906b3334f8f0bfe9e4db3",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_NVDA": {
+      "url": "https://api.nasdaq.com/api/quote/NVDA/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.698195+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\NVDA_history.json",
+      "response_sha256": "6219b55817d71c713ce9741589e6bb248aaae8385adc89a1dcd26181e5b9e8d8",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\NVDA_history.json",
+      "sha256": "6219b55817d71c713ce9741589e6bb248aaae8385adc89a1dcd26181e5b9e8d8",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_NVDA": {
+      "url": "https://api.nasdaq.com/api/quote/NVDA/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.846948+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/NVDA/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\NVDA_dividends.json",
+      "response_sha256": "e7ce080f9eac0a50fdb27b4bad6cbad4c605e9b283dc2702dc4d31e411ee91b0",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\NVDA_dividends.json",
+      "sha256": "e7ce080f9eac0a50fdb27b4bad6cbad4c605e9b283dc2702dc4d31e411ee91b0",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_AMZN": {
+      "url": "https://api.nasdaq.com/api/quote/AMZN/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:04.961472+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\AMZN_history.json",
+      "response_sha256": "1d1cdb5ee1470b72168dd56948eabbb31a0243e14d844d8644df8582dc93d6b5",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\AMZN_history.json",
+      "sha256": "1d1cdb5ee1470b72168dd56948eabbb31a0243e14d844d8644df8582dc93d6b5",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_AMZN": {
+      "url": "https://api.nasdaq.com/api/quote/AMZN/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.126657+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/AMZN/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\AMZN_dividends.json",
+      "response_sha256": "2d0b7335d6da7bc87266849e6d466501ce824419b2d9cbfcd23fae2f36c06ea3",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\AMZN_dividends.json",
+      "sha256": "2d0b7335d6da7bc87266849e6d466501ce824419b2d9cbfcd23fae2f36c06ea3",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_JPM": {
+      "url": "https://api.nasdaq.com/api/quote/JPM/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.358142+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/JPM/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\JPM_history.json",
+      "response_sha256": "203083801524899169a018b08b35d066e80d8e4d8dd1e227db85fcd011d5b20a",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\JPM_history.json",
+      "sha256": "203083801524899169a018b08b35d066e80d8e4d8dd1e227db85fcd011d5b20a",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_JPM": {
+      "url": "https://api.nasdaq.com/api/quote/JPM/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.365204+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/JPM/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\JPM_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\JPM_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_XOM": {
+      "url": "https://api.nasdaq.com/api/quote/XOM/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.543239+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/XOM/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\XOM_history.json",
+      "response_sha256": "b5c52d7e9f06f002f34efd779fcdc547253f16adaae43f0b2babaa72e5f52fa9",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\XOM_history.json",
+      "sha256": "b5c52d7e9f06f002f34efd779fcdc547253f16adaae43f0b2babaa72e5f52fa9",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_XOM": {
+      "url": "https://api.nasdaq.com/api/quote/XOM/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.572909+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/XOM/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\XOM_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\XOM_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_JNJ": {
+      "url": "https://api.nasdaq.com/api/quote/JNJ/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.678978+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/JNJ/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\JNJ_history.json",
+      "response_sha256": "49f9027be5a8e468311cedd0f315230020c9b98db9ac519baa9520bf0a4fc23f",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\JNJ_history.json",
+      "sha256": "49f9027be5a8e468311cedd0f315230020c9b98db9ac519baa9520bf0a4fc23f",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_JNJ": {
+      "url": "https://api.nasdaq.com/api/quote/JNJ/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:05.864273+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/JNJ/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\JNJ_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\JNJ_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_PG": {
+      "url": "https://api.nasdaq.com/api/quote/PG/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.112289+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/PG/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\PG_history.json",
+      "response_sha256": "dae05888fee0a692b87aa8ddd080daf07cc5f503a345c04660d3af288b1f9080",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\PG_history.json",
+      "sha256": "dae05888fee0a692b87aa8ddd080daf07cc5f503a345c04660d3af288b1f9080",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_PG": {
+      "url": "https://api.nasdaq.com/api/quote/PG/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.172790+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/PG/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\PG_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\PG_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_KO": {
+      "url": "https://api.nasdaq.com/api/quote/KO/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.191153+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/KO/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\KO_history.json",
+      "response_sha256": "9f903c7fd2b36666c76278b57a8d3c15a912c76f266ae5464b9c884e680ed095",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\KO_history.json",
+      "sha256": "9f903c7fd2b36666c76278b57a8d3c15a912c76f266ae5464b9c884e680ed095",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_KO": {
+      "url": "https://api.nasdaq.com/api/quote/KO/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.193091+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/KO/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\KO_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\KO_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_CAT": {
+      "url": "https://api.nasdaq.com/api/quote/CAT/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.486592+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/CAT/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\CAT_history.json",
+      "response_sha256": "988c03d35b779a37d247219c65106db4e427eb984e1017ea0d6f363ac2176848",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\CAT_history.json",
+      "sha256": "988c03d35b779a37d247219c65106db4e427eb984e1017ea0d6f363ac2176848",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_CAT": {
+      "url": "https://api.nasdaq.com/api/quote/CAT/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.520947+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/CAT/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\CAT_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\CAT_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_DUK": {
+      "url": "https://api.nasdaq.com/api/quote/DUK/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.661348+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/DUK/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\DUK_history.json",
+      "response_sha256": "e2c3c10d95d8effcdbc0356ba8bf10d34ba66916af3b9925b444d04526d30f11",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\DUK_history.json",
+      "sha256": "e2c3c10d95d8effcdbc0356ba8bf10d34ba66916af3b9925b444d04526d30f11",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_DUK": {
+      "url": "https://api.nasdaq.com/api/quote/DUK/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.768791+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/DUK/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\DUK_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\DUK_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_NEE": {
+      "url": "https://api.nasdaq.com/api/quote/NEE/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:06.818973+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/NEE/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\NEE_history.json",
+      "response_sha256": "942471a402018d38433d8bebbeb38288a5d9c49bce83283c300202743682f32a",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\NEE_history.json",
+      "sha256": "942471a402018d38433d8bebbeb38288a5d9c49bce83283c300202743682f32a",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_NEE": {
+      "url": "https://api.nasdaq.com/api/quote/NEE/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.118564+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/NEE/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\NEE_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\NEE_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_EMR": {
+      "url": "https://api.nasdaq.com/api/quote/EMR/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.130217+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/EMR/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\EMR_history.json",
+      "response_sha256": "5431bc8aaefddbad8b7064b77138adb02d9d35e44ce34fb5d1e07689a738daa0",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\EMR_history.json",
+      "sha256": "5431bc8aaefddbad8b7064b77138adb02d9d35e44ce34fb5d1e07689a738daa0",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_EMR": {
+      "url": "https://api.nasdaq.com/api/quote/EMR/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.365527+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/EMR/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\EMR_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\EMR_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_ITW": {
+      "url": "https://api.nasdaq.com/api/quote/ITW/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.440371+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/ITW/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\ITW_history.json",
+      "response_sha256": "c2c0d30d678f8bd4da5bdeb3f4c7cc29015b65392eb93ba54239821696cf4c57",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\ITW_history.json",
+      "sha256": "c2c0d30d678f8bd4da5bdeb3f4c7cc29015b65392eb93ba54239821696cf4c57",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_ITW": {
+      "url": "https://api.nasdaq.com/api/quote/ITW/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.649539+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/ITW/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\ITW_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\ITW_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_prices_CVX": {
+      "url": "https://api.nasdaq.com/api/quote/CVX/historical",
+      "parameters": {
+        "assetclass": "stocks",
+        "fromdate": "2020-01-01",
+        "todate": "2026-11-01",
+        "limit": 9999
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.670697+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/CVX/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\CVX_history.json",
+      "response_sha256": "707aede94d624ef676f65ead53544d6fc5565b12baa797c5417dd68236f18bd5",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\CVX_history.json",
+      "sha256": "707aede94d624ef676f65ead53544d6fc5565b12baa797c5417dd68236f18bd5",
+      "retrieval_status": "retrieved"
+    },
+    "nasdaq_dividends_CVX": {
+      "url": "https://api.nasdaq.com/api/quote/CVX/dividends",
+      "parameters": {
+        "assetclass": "stocks"
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.776620+00:00",
+      "http_status": 200,
+      "resolved_url": "https://api.nasdaq.com/api/quote/CVX/dividends?assetclass=stocks",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\CVX_dividends.json",
+      "response_sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "path": "data\\raw\\verification\\20261112T191603695285Z\\CVX_dividends.json",
+      "sha256": "b89695b4db2c5ddd1a7ff40f2e2872a52096a694174195396b0fcc9097d47071",
+      "retrieval_status": "retrieved"
+    },
+    "massive_access": {
+      "url": "https://api.massive.com/v2/aggs/ticker/CVX/range/1/day/2020-01-01/2020-01-31",
+      "parameters": {
+        "adjusted": "true"
+      },
+      "retrieved_utc": "2026-11-12T19:16:07.984951+00:00",
+      "http_status": 401,
+      "resolved_url": "https://api.massive.com/v2/aggs/ticker/CVX/range/1/day/2020-01-01/2020-01-31?adjusted=true",
+      "response_path": "data\\raw\\verification\\20261112T191603695285Z\\massive_access.json",
+      "response_sha256": "6ac41d6da5bc13a72a3f194d8c2e4066ae7ab33dd94f3867d5051b30f6deab63",
+      "retrieval_status": "unavailable",
+      "error": "401 Client Error: Unauthorized for url: https://api.massive.com/v2/aggs/ticker/CVX/range/1/day/2020-01-01/2020-01-31?adjusted=true"
+    }
+  },
+  "access": {
+    "crsp_wrds": {
+      "available": false,
+      "reason": "No authenticated CRSP/WRDS connection or dataset entitlement configured; no data retrieved."
+    },
+    "massive": {
+      "available": false,
+      "reason": "No MASSIVE_API_KEY or POLYGON_API_KEY configured; public probe requires authentication."
+    },
+    "credential_presence": {
+      "WRDS_USERNAME": false,
+      "CRSP_WRDS_USERNAME": false,
+      "MASSIVE_API_KEY": false,
+      "POLYGON_API_KEY": false
+    }
+  }
+}

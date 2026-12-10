@@ -1,0 +1,37 @@
+[
+  {
+    "source": "workbook",
+    "path": "Fama_French.xlsx",
+    "snapshot": "data\\raw\\legacy\\Fama_French.xlsx",
+    "bytes": 195032,
+    "sha256": "4446882b53dfeba74f6d3e40cabe93a6ff3dbcc5ea98805e7ff0c36758b24445"
+  },
+  {
+    "source": "bab",
+    "path": "Betting Against Beta Equity Factors Monthly.xlsx",
+    "snapshot": "data\\raw\\legacy\\Betting Against Beta Equity Factors Monthly.xlsx",
+    "bytes": 2504680,
+    "sha256": "9f4ee5eb1dfc28ea81479228bf650ce0dff74a933c806735a36500cf72aeeca0"
+  },
+  {
+    "source": "qmj",
+    "path": "Quality Minus Junk Factors Monthly.xlsx",
+    "snapshot": "data\\raw\\legacy\\Quality Minus Junk Factors Monthly.xlsx",
+    "bytes": 2265582,
+    "sha256": "d26f09cd8f58977f478e8fb298d22b1efe2d262c5f4a3a21b8ec112e041d6fbf"
+  },
+  {
+    "source": "mom",
+    "path": "F-F_Momentum_Factor.csv",
+    "snapshot": "data\\raw\\legacy\\F-F_Momentum_Factor.csv",
+    "bytes": 21656,
+    "sha256": "81ff7cab5517159daa5a66c83fd90d4076a0864be2d5fef179719c0f9049a8cb"
+  },
+  {
+    "source": "liq",
+    "path": "liq_data_1962_2025.txt",
+    "snapshot": "data\\raw\\legacy\\liq_data_1962_2025.txt",
+    "bytes": 36696,
+    "sha256": "a7aaa9a04de6ee566fef6afe627e5a167fcb1bc3da85575914154d05a464336a"
+  }
+]

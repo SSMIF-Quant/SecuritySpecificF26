@@ -1,0 +1,6 @@
+stock,date,issuer_ratio,provider_ratio,matched,source_url,checked_date,scope
+AAPL,2020-08-31,4,4,True,https://investor.apple.com/dividend-history/,2026-11-12,Original issuer publication checked; does not certify absence of other actions
+NVDA,2021-07-20,4,4,True,https://nvidianews.nvidia.com/news/nvidia-announces-four-for-one-stock-split-pending-stockholder-approval-at-annual-meeting-set-for-june-3,2026-11-12,Original issuer publication checked; first split-adjusted trading date differs from distribution date
+NVDA,2024-06-10,10,10,True,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025,2026-11-12,Original issuer publication checked; distribution after close June 7 and trading June 10
+AMZN,2022-06-06,20,20,True,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/f6c12bbc-aa86-4f1a-8d28-f790dab31a24.pdf,2026-11-12,Issuer-hosted original 8-K checked; first split-adjusted trading date
+NEE,2020-10-27,4,4,True,https://www.sec.gov/Archives/edgar/data/753308/000075330820000165/nee8-kdated09x14x2020.htm,2026-11-12,Original issuer SEC filing checked; distribution October 26 and trading October 27

@@ -1,0 +1,26 @@
+{
+  "evidence_type": "user clarification; not independently verified",
+  "statement": "turnover was calculated using total volumes from excel stockhistory divided by shares outstanding from yfinance",
+  "intended_measure": "lagged turnover-sorted long-short portfolio return",
+  "clarification": "User confirms rank all 15 stocks by previous-month volume/shares outstanding; current-month equal-weighted top-five returns minus bottom-five returns. Each stock used its most recent yfinance shares-outstanding value as a fixed denominator across history. Original values and retrieval date are not supplied.",
+  "denominator_policy_reported": "one most-recent shares-outstanding value per stock reused across history",
+  "point_in_time_validated": false,
+  "hindsight_risk": "If the snapshot postdates historical portfolio formation, rankings use future information; one-month volume lag does not fix this.",
+  "stock_scope_reported": "15-stock workbook universe",
+  "transformation_reported": "previous-month turnover ranks; current-month high-minus-low portfolio return",
+  "group_size": 5,
+  "weighting": "equal within each leg",
+  "numerator_reported_source": "Excel STOCKHISTORY total share volume",
+  "denominator_reported_source": "yfinance shares outstanding",
+  "base_ratio_units": "dimensionless shares traded / shares outstanding used only for sorting",
+  "factor_units": "return spread; stored decimal scale supported by numerical regression replication but independent construction not verified",
+  "unresolved": [
+    "Saved shares-outstanding observations and portfolio memberships",
+    "Whether stock returns used price or total returns and exact tie handling",
+    "Original 15 fixed shares values and snapshot retrieval date for exact legacy reconstruction",
+    "Separate point-in-time historical shares data for a valid robustness construction",
+    "Consistent split basis for volume and shares outstanding"
+  ],
+  "independently_validated": false,
+  "cross_stock_enabled": false
+}

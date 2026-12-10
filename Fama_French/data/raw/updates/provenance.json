@@ -1,0 +1,22 @@
+{
+  "ff5": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+    "status": "downloaded",
+    "retrieved_utc": "2026-11-12T18:49:50.555763+00:00",
+    "sha256": "0028f2f3b9f634c34a2bdc0e67dc1e6fc22a2ef18b77177a7926635a785330dd"
+  },
+  "liquidity": {
+    "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/liq_data_1962_2025.txt",
+    "status": "downloaded",
+    "retrieved_utc": "2026-11-12T19:00:20.405324+00:00",
+    "sha256": "e9bafb48139aa6e588e032e35a90dce6edc5daf3fdcfe09c452f61caf6e04fbe",
+    "previous_attempts": [
+      {
+        "url": "https://finance.wharton.upenn.edu/~stambaug/liq_data_1962_2025.txt",
+        "status": "unavailable",
+        "error": "404 Client Error: Not Found for url: https://www.wharton.upenn.edu:443/404",
+        "retrieved_utc": "2026-11-12T18:49:51.152621+00:00"
+      }
+    ]
+  }
+}

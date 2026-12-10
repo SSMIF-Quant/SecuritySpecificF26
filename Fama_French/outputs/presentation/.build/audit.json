@@ -1,0 +1,393 @@
+{
+  "verified_date": "2026-11-12",
+  "slide_count": 2,
+  "team_slide_numbers": [
+    34,
+    35
+  ],
+  "total_regressions": 450,
+  "groups": {
+    "('legacy_price', 'common_primary')": 150,
+    "('total_return', 'common_primary')": 150,
+    "('total_return', 'maximum_available')": 150
+  },
+  "primary_n": 71,
+  "legacy_cvx": {
+    "n": 71,
+    "r2": 0.579757140628,
+    "adj_r2": 0.54743076683
+  },
+  "original_family": {
+    "MOM": {
+      "fit": 6,
+      "bh": 0,
+      "by": 0,
+      "mean_delta_adj_r2": 0.004408404256822674,
+      "significant_stocks": [],
+      "rows": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32,
+        37,
+        42,
+        47,
+        52,
+        57,
+        62,
+        67,
+        72
+      ],
+      "significant_rows": []
+    },
+    "BAB": {
+      "fit": 11,
+      "bh": 2,
+      "by": 1,
+      "mean_delta_adj_r2": 0.013278898565143001,
+      "significant_stocks": [
+        "DUK",
+        "NEE"
+      ],
+      "rows": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33,
+        38,
+        43,
+        48,
+        53,
+        58,
+        63,
+        68,
+        73
+      ],
+      "significant_rows": [
+        53,
+        58
+      ]
+    },
+    "QMJ": {
+      "fit": 5,
+      "bh": 1,
+      "by": 0,
+      "mean_delta_adj_r2": 0.0046525905883041995,
+      "significant_stocks": [
+        "NVDA"
+      ],
+      "rows": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34,
+        39,
+        44,
+        49,
+        54,
+        59,
+        64,
+        69,
+        74
+      ],
+      "significant_rows": [
+        14
+      ]
+    },
+    "LIQ": {
+      "fit": 5,
+      "bh": 2,
+      "by": 2,
+      "mean_delta_adj_r2": 0.008789881858164265,
+      "significant_stocks": [
+        "MSFT",
+        "CAT"
+      ],
+      "rows": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75
+      ],
+      "significant_rows": [
+        10,
+        50
+      ]
+    },
+    "VOL": {
+      "fit": 13,
+      "bh": 11,
+      "by": 9,
+      "mean_delta_adj_r2": 0.076084480147226,
+      "significant_stocks": [
+        "AAPL",
+        "NVDA",
+        "AMZN",
+        "JNJ",
+        "PG",
+        "KO",
+        "CAT",
+        "DUK",
+        "NEE",
+        "EMR",
+        "ITW"
+      ],
+      "rows": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41,
+        46,
+        51,
+        56,
+        61,
+        66,
+        71,
+        76
+      ],
+      "significant_rows": [
+        6,
+        16,
+        21,
+        36,
+        41,
+        46,
+        51,
+        56,
+        61,
+        66,
+        71
+      ]
+    }
+  },
+  "revised_family": {
+    "MOM": {
+      "fit": 6,
+      "bh": 0,
+      "significant_stocks": [],
+      "significant_rows": [],
+      "rows": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58
+      ]
+    },
+    "BAB": {
+      "fit": 11,
+      "bh": 1,
+      "significant_stocks": [
+        "NEE"
+      ],
+      "significant_rows": [
+        47
+      ],
+      "rows": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59
+      ]
+    },
+    "QMJ": {
+      "fit": 5,
+      "bh": 1,
+      "significant_stocks": [
+        "NVDA"
+      ],
+      "significant_rows": [
+        12
+      ],
+      "rows": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ]
+    },
+    "LIQ": {
+      "fit": 5,
+      "bh": 2,
+      "significant_stocks": [
+        "MSFT",
+        "CAT"
+      ],
+      "significant_rows": [
+        9,
+        41
+      ],
+      "rows": [
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61
+      ]
+    },
+    "VOL_LOO": {
+      "fit": 10,
+      "bh": 4,
+      "significant_stocks": [
+        "JNJ",
+        "PG",
+        "KO",
+        "DUK"
+      ],
+      "significant_rows": [
+        68,
+        69,
+        70,
+        72
+      ],
+      "rows": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    }
+  },
+  "tests_passed": 49,
+  "forecasts": {
+    "comparisons": 150,
+    "n_each": 21,
+    "positive_vs_mean": 1,
+    "positive_rows": [
+      87
+    ]
+  },
+  "quality_gate": {
+    "estimation_permitted": true,
+    "results_provisional": true,
+    "final_conclusions_permitted": false,
+    "status": "PROVISIONAL",
+    "snapshot": "20261112T191603695285Z",
+    "source_manifest_sha256": "d9b133d6129263d1815d68b2deccba166a58fe5b7d3dd8620076c7e57a7c8a90",
+    "critical_unresolved_count": 0,
+    "requires_investigation_count": 13,
+    "stock_return_method": "cash_reinvestment",
+    "official_factor_sources_received": 5,
+    "independent_price_histories_received": 15,
+    "selected_factor_file": "data\\validated\\factors_selected_decimal.csv",
+    "selected_return_file": "data/validated/stock_returns_cash_reinvestment.csv",
+    "validated_files": {
+      "data\\validated\\dollar_volume_workbook_audited.csv": "50155cbb21c4cdadcb00b011ed607afb3926933a0ec88ce7856ac5b7426057d5",
+      "data\\validated\\factors_selected_decimal.csv": "5086f2ed0eca8a44e6d6966004208d01c9c1136129dcf196cb06fd6870742443",
+      "data\\validated\\nasdaq_monthly_prices_volumes.csv": "419a76ca35c86916c961a2c8510d63978607aa1f0dd8f34447b05d365daa18a2",
+      "data\\validated\\stock_returns_cash_reinvestment.csv": "19cace9da8dbc9cd18cf95b7cd09a88c09a3ee8fbdf2cd94278324324a853bf4"
+    },
+    "reference_files": {
+      "data/reference/issuer_split_anchors.csv": "18942a3971fdd2fb2ffb0cbcaa22a7c18cbb59622986b36f40d7c4652d67d732"
+    }
+  },
+  "classifications": {
+    "Requires investigation": 13,
+    "Validated with caveats": 4,
+    "Validated": 3
+  },
+  "source_hashes": {
+    "README.md": "bd0ffe8080ffda1146b567c6ffb159132e9148f3092409fb4b14567d6b9bce0f",
+    "docs/progress.md": "b98f04c052ab730489d01abff3abd3f8b156aab1d1c2256460c174c2d6b564a5",
+    "docs/data-verification-plan.md": "a5911970a30b0c4ce61981e19a3b853c3c07b76ca8fff5639102638c94c2cd9c",
+    "config.yaml": "0e9599aeeb1db81a241ee188ff182777b0d7ab509daa01abf52f9c29e0baf5b5",
+    "outputs/reports/research_report.md": "6fe44ae61977d3449e062c8e614c54998e3689a6b275cb5c88780ae50e1a9b3c",
+    "outputs/reports/independent_data_validation.md": "41345d9e189029625bb2c77674ff0159d240efcd6fbad772d3496b1ee2f424e4",
+    "outputs/reports/data_quality_gate.json": "8233535344c4bc5a2af8e0e7eea57e79e02968a87e1d27c49dcb28ebba52b44c",
+    "src/regression.py": "071d900ad4de8f1c582c18988e73aad7f98b39e2fbbbe5af5818b47da5b3225a",
+    "src/diagnostics.py": "74edcf7aff1aa4c2c4c901ae8d8c5ac514f5c7bda1db5f156302b9b6706bf50b",
+    "src/volume_factor.py": "8425f56148be73708a20142e7372b41f21f8fb7428344c3e1bf23c3c231f3c00",
+    "src/independent_validation.py": "22c2fb33a2f4decbf73696af1327c92a4d045b2074c472cc9561b13dc56f035d",
+    "main.py": "bc398920668c12722ea10f0fd258231e562b6ce8170e7016ce37e56fe59ceb57",
+    "Quant Team Updates.pptx": "8559421d8d2c513755950d4c6bfc1f4263a9926715ac30f46de5c50d05d1bbea",
+    "outputs/tables/regression_results.csv": "920ff1d1276180d6585a92cede7b46339a93ba72062d9f8e5a04826ff4efb073",
+    "outputs/tables/cvx_legacy_replication.csv": "1e3927e4bcc50431b824624a0e822f9a1c965ad8ac5938792087ef50c7fb4394",
+    "outputs/tables/extension_summary.csv": "c424cf8c0a4e436a1e949c8016357c43e4357f9e349fd64e8af47869273d734b",
+    "outputs/tables/individual_extensions.csv": "20b29e50842d6d21294e4991d4a64db1bc181231604e2d2c005582e76d8a49d3",
+    "outputs/tables/individual_extensions_revised_volume.csv": "29e6bca6f8632e7da1deffcf12858958bf208f57aaec95ea28639730d3f29bcd",
+    "outputs/tables/independent_source_classifications.csv": "1feecf4543ce5b95fc9f2249045ba9b75293cb5c7f6d86d50bf1bc9ba6e8c97a",
+    "outputs/tables/independent_issues.csv": "54a38eceb1bc2e10635dd7caa2a8758b14adefcede62d3bb45a6e9b4ef984248",
+    "outputs/tables/forecast_summary.csv": "881919800e6c46e2a9ebca9b35db04dcde51fef53a47f98de144b2cdffebee21",
+    "outputs/tables/primary_adj_r2.csv": "2fd818ea2e28b6633231f60c4270625a1e0b945258fc9e6f4c5ee5541e600e05",
+    "outputs/tables/primary_hac_wald_p.csv": "26d0be2932ca9b9c7724aa931f657233facba64b917899eb9648cfdf908ce12e",
+    "outputs/tables/factor_correlation.csv": "33e88f52d215f3ded05563c294337c73fec41e2f5f603429bd6ec4ae859bf1e2",
+    "outputs/tables/factor_spanning.csv": "406a09bd262e77efc7215a2e238339c77d4ea2122fabaa88905b5cd402972750"
+  }
+}

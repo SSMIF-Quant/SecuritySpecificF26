@@ -1,0 +1,7 @@
+chart,factor,higher_adjusted_r2,hac_bh_significant,family,n_stocks,n_months,status
+published,MOM,6,0,original75,15,71,PROVISIONAL
+published,BAB,11,2,original75,15,71,PROVISIONAL
+published,QMJ,5,1,original75,15,71,PROVISIONAL
+published,LIQ,5,2,original75,15,71,PROVISIONAL
+volume,VOL,13,11,original75,15,71,PROVISIONAL
+volume,VOL_LOO,10,4,revised75,15,71,PROVISIONAL

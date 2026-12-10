@@ -1,0 +1,91 @@
+{
+  "sha256": "4446882b53dfeba74f6d3e40cabe93a6ff3dbcc5ea98805e7ff0c36758b24445",
+  "sheets": [
+    {
+      "sheet": "Dashboard",
+      "dimensions": "A1:D17",
+      "populated_cells": 48,
+      "charts": 1,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": [
+        "barChart"
+      ]
+    },
+    {
+      "sheet": "Regression ResultsCorr Matrix",
+      "dimensions": "A1:Z87",
+      "populated_cells": 542,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    },
+    {
+      "sheet": "Factor Data",
+      "dimensions": "A1:L82",
+      "populated_cells": 953,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    },
+    {
+      "sheet": "Regression Data",
+      "dimensions": "A1:T998",
+      "populated_cells": 1186,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    },
+    {
+      "sheet": "Stock Data",
+      "dimensions": "A1:BJ83",
+      "populated_cells": 5088,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    },
+    {
+      "sheet": "Stock Returns",
+      "dimensions": "A1:P83",
+      "populated_cells": 1297,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [
+        "B1:P1"
+      ],
+      "chart_xml": []
+    },
+    {
+      "sheet": "Exposures",
+      "dimensions": "A1:D6",
+      "populated_cells": 9,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    },
+    {
+      "sheet": "READ ME",
+      "dimensions": "A1:Z1000",
+      "populated_cells": 42,
+      "charts": 0,
+      "images": 0,
+      "tables": [],
+      "merged_ranges": [],
+      "chart_xml": []
+    }
+  ],
+  "defined_names": [],
+  "external_links": 0
+}

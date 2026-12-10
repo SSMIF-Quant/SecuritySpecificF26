@@ -1,0 +1,25 @@
+{
+  "source_sha256": "8559421d8d2c513755950d4c6bfc1f4263a9926715ac30f46de5c50d05d1bbea",
+  "changed_existing_parts": [
+    "ppt/notesSlides/notesSlide34.xml",
+    "ppt/notesSlides/notesSlide35.xml",
+    "ppt/slides/slide34.xml",
+    "ppt/slides/slide35.xml",
+    "ppt/slides/_rels/slide35.xml.rels",
+    "[Content_Types].xml"
+  ],
+  "new_parts": [
+    "ppt/charts/_rels/chartFF1.xml.rels",
+    "ppt/charts/_rels/chartFF2.xml.rels",
+    "ppt/charts/chartFF1.xml",
+    "ppt/charts/chartFF2.xml",
+    "ppt/embeddings/fama_factor_counts_1.xlsx",
+    "ppt/embeddings/fama_factor_counts_2.xlsx"
+  ],
+  "preserved_other_slides": 35,
+  "full_slide_count": 37,
+  "standalone_slide_count": 2,
+  "native_charts": 2,
+  "editable_table": 1,
+  "authoring": "template-preserving OOXML; original masters/layouts/themes retained"
+}

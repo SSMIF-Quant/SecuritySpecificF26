@@ -1,0 +1,26 @@
+{
+  "changed_parts": [
+    "ppt/notesSlides/notesSlide34.xml",
+    "ppt/notesSlides/notesSlide35.xml",
+    "ppt/slides/slide34.xml",
+    "ppt/slides/slide35.xml"
+  ],
+  "means": {
+    "M1": 0.5405571592490667,
+    "M2": 0.5516560516800666,
+    "M3": 0.5597662179046666,
+    "M4": 0.5518793077545333,
+    "M5": 0.5556619740582668,
+    "M6": 0.6171884639226667,
+    "M7": 0.5791729929738667,
+    "M8": 0.5943753044792001,
+    "M9": 0.6588091542132666,
+    "M10": 0.6223433955124666
+  },
+  "hashes": {
+    "outputs/tables/primary_r2.csv": "b74f84d703285d8fd76bf9feb882f6ed276f38c21036cea2671e6004aa4a19fe",
+    "outputs/tables/regression_results.csv": "920ff1d1276180d6585a92cede7b46339a93ba72062d9f8e5a04826ff4efb073",
+    "config.yaml": "0e9599aeeb1db81a241ee188ff182777b0d7ab509daa01abf52f9c29e0baf5b5",
+    "Quant Team Updates.pptx": "8559421d8d2c513755950d4c6bfc1f4263a9926715ac30f46de5c50d05d1bbea"
+  }
+}

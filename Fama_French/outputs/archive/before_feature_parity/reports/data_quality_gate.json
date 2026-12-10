@@ -1,0 +1,24 @@
+{
+  "estimation_permitted": true,
+  "results_provisional": true,
+  "final_conclusions_permitted": false,
+  "status": "PROVISIONAL",
+  "snapshot": "20261112T191603695285Z",
+  "source_manifest_sha256": "d9b133d6129263d1815d68b2deccba166a58fe5b7d3dd8620076c7e57a7c8a90",
+  "critical_unresolved_count": 0,
+  "requires_investigation_count": 13,
+  "stock_return_method": "cash_reinvestment",
+  "official_factor_sources_received": 5,
+  "independent_price_histories_received": 15,
+  "selected_factor_file": "data\\validated\\factors_selected_decimal.csv",
+  "selected_return_file": "data/validated/stock_returns_cash_reinvestment.csv",
+  "validated_files": {
+    "data\\validated\\dollar_volume_workbook_audited.csv": "50155cbb21c4cdadcb00b011ed607afb3926933a0ec88ce7856ac5b7426057d5",
+    "data\\validated\\factors_selected_decimal.csv": "5086f2ed0eca8a44e6d6966004208d01c9c1136129dcf196cb06fd6870742443",
+    "data\\validated\\nasdaq_monthly_prices_volumes.csv": "419a76ca35c86916c961a2c8510d63978607aa1f0dd8f34447b05d365daa18a2",
+    "data\\validated\\stock_returns_cash_reinvestment.csv": "19cace9da8dbc9cd18cf95b7cd09a88c09a3ee8fbdf2cd94278324324a853bf4"
+  },
+  "reference_files": {
+    "data/reference/issuer_split_anchors.csv": "18942a3971fdd2fb2ffb0cbcaa22a7c18cbb59622986b36f40d7c4652d67d732"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "source_inventory": "pass: all five inputs inspected, all sheets inventoried, headers discovered by content",
+  "factor_units": "pass: French /100, AQR percentage formats imply decimal storage, LIQ fourth column agrees with legacy",
+  "source_duplicates": "pass: duplicate monthly keys rejected",
+  "legacy_replication": {
+    "status": "pass",
+    "models": 9,
+    "max_r2_error": 6.96130930677441e-11,
+    "max_adj_r2_error": 4.554878696438891e-11,
+    "tolerance": 2e-08,
+    "n": 71
+  },
+  "volume_replication": {
+    "status": "pass",
+    "n": 80,
+    "max_absolute_error": 4.360001248926437e-11,
+    "tolerance": 2e-10
+  },
+  "cached_price_return_formulas": {
+    "status": "pass",
+    "max_absolute_error": 4.9871579088645035e-11
+  },
+  "primary_alignment": {
+    "status": "pass",
+    "n": 71,
+    "stocks": 15,
+    "missing_factor_values": 0,
+    "missing_stock_values": 0
+  },
+  "market_cache_hashes": "pass: 15 cached vendor series match retrieval hashes",
+  "updated_factor_hashes": "pass: official FF5 and liquidity snapshots verified against recorded download hashes",
+  "workbook_month_audit": {
+    "suspect_months": [
+      "2026-09"
+    ],
+    "rule": "Exclude ranking signal when all 15 closes differ from vendor month-end Close by more than USD 0.02; raw cached observations retained"
+  },
+  "excess_returns": "pass: total-return proxy minus same-month French RF, no implicit zero RF",
+  "leave_one_out": "pass: target has zero portfolio weight for every month and all 15 targets",
+  "regression_outputs": {
+    "status": "pass",
+    "rows": 450,
+    "primary_stock_model_pairs": 150,
+    "coefficient_rows": 7380,
+    "primary_n_values": [
+      71
+    ]
+  },
+  "original_files_unchanged": "pass: SHA-256 matches before and after all processing",
+  "charts": {
+    "status": "generated",
+    "files": [
+      "model_comparison.png",
+      "model_comparison.svg",
+      "incremental_r2.png",
+      "incremental_r2.svg",
+      "incremental_evidence.png",
+      "incremental_evidence.svg",
+      "cross_stock_summary.png",
+      "cross_stock_summary.svg",
+      "factor_structure.png",
+      "factor_structure.svg",
+      "factor_exposures.png",
+      "factor_exposures.svg",
+      "coefficient_intervals.png",
+      "coefficient_intervals.svg",
+      "volume_robustness.png",
+      "volume_robustness.svg",
+      "cvx_diagnostics.png",
+      "cvx_diagnostics.svg",
+      "rolling_exposures.png",
+      "rolling_exposures.svg",
+      "model_stability.png",
+      "model_stability.svg",
+      "industry_comparison.png",
+      "industry_comparison.svg",
+      "exploratory_forecasts.png",
+      "exploratory_forecasts.svg"
+    ]
+  },
+  "elapsed_seconds": 37.66
+}

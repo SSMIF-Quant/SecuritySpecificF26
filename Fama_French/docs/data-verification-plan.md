@@ -1,0 +1,12 @@
+# Independent source verification extension
+
+This extends the existing completed migration without replacing its code or original data. The new user requirements govern this work.
+
+- [x] Preserve current outputs as a historical run. Retrieve fresh official French FF5/MOM, AQR USA BAB/QMJ and author-hosted LIQ files into a separate immutable verification cache with URLs, retrieval times, HTTP/application statuses and SHA-256 hashes.
+- [x] Check accessible licensed sources without exposing credentials. CRSP/WRDS credentials are not configured and the WRDS adapter is absent; Massive/Polygon keys are not configured (a public request returned authentication required). Record those limitations. Nasdaq's public historical endpoint independently cross-checks all 15 Yahoo/workbook price/volume histories. Corporate-action coverage is assessed separately; missing histories never imply no dividends/splits.
+- [x] Compare every factor month, report revisions separately from parsing/unit/date errors, verify geographic definitions, missing markers and percentage formats. Use separately stored, officially verified factors for the revised research run; preserve historical-vintage replication.
+- [x] Verify empirical exchange sessions/month-end dates, daily and monthly price/volume differences, all reported actions, issuer split anchors, provider dividend conventions, cash-reinvestment versus adjusted-close returns, and input completeness. Document unresolved provider differences rather than choosing a convenient value silently.
+- [x] Add pytest checks for download schema validation, units/revisions, calendar/session alignment, split/dividend mathematics, source classifications and a fail-closed research gate. Critical input contradictions block estimation; incomplete independent verification produces explicitly provisional outputs and blocks final research conclusions.
+- [x] Generate an independent data-validation report, machine-readable classifications/checks/discrepancy tables, validated inputs, and a manifest linking regression outputs to those inputs. Re-run analysis only after the gate, and propagate provisional status into tables, workbook, charts and report. Verify the complete pipeline and tests.
+
+Source states: `Validated`, `Validated with caveats`, `Requires investigation`. Numerical plausibility or a matching hash alone is not independent validation. Report independence and action-data completeness explicitly.

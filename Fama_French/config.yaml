@@ -1,0 +1,92 @@
+tickers: [AAPL, MSFT, NVDA, AMZN, JPM, XOM, JNJ, PG, KO, CAT, DUK, NEE, EMR, ITW, CVX]
+industries:
+  AAPL: Technology
+  MSFT: Technology
+  NVDA: Technology
+  AMZN: Consumer discretionary
+  JPM: Financials
+  XOM: Energy
+  JNJ: Health care
+  PG: Consumer staples
+  KO: Consumer staples
+  CAT: Industrials
+  DUK: Utilities
+  NEE: Utilities
+  EMR: Industrials
+  ITW: Industrials
+  CVX: Energy
+inputs:
+  workbook: Fama_French.xlsx
+  bab: Betting Against Beta Equity Factors Monthly.xlsx
+  qmj: Quality Minus Junk Factors Monthly.xlsx
+  mom: F-F_Momentum_Factor.csv
+  liq: liq_data_1962_2025.txt
+  total_returns: data/raw/market
+  updated_ff5: data/raw/updates/ff5.csv
+  updated_liq: data/raw/updates/liquidity.txt
+sample:
+  start: '2020-02'
+  end: '2025-12'
+  available_end: '2026-10'
+  maximum_available: true
+models:
+  M1: [Mkt_RF, SMB, HML, RMW, CMA]
+  M2: [Mkt_RF, SMB, HML, RMW, CMA, MOM]
+  M3: [Mkt_RF, SMB, HML, RMW, CMA, BAB]
+  M4: [Mkt_RF, SMB, HML, RMW, CMA, QMJ]
+  M5: [Mkt_RF, SMB, HML, RMW, CMA, LIQ]
+  M6: [Mkt_RF, SMB, HML, RMW, CMA, VOL]
+  M7: [Mkt_RF, SMB, HML, RMW, CMA, MOM, BAB, QMJ]
+  M8: [Mkt_RF, SMB, HML, RMW, CMA, MOM, BAB, QMJ, LIQ]
+  M9: [Mkt_RF, SMB, HML, RMW, CMA, MOM, BAB, QMJ, LIQ, VOL]
+  M10: [Mkt_RF, SMB, HML, RMW, CMA, MOM, BAB, QMJ, LIQ, VOL]
+volume:
+  group_size: 5
+  robustness_model: M10
+  alternative_group_size: 4
+model_identity:
+  M9: original_VOL
+  M10: target_specific_leave_one_out_VOL
+quarantined_legacy_features:
+  TUR:
+    status: Requires investigation
+    include_in_cross_stock_models: false
+    run_cached_exploratory: true
+    reason: Fixed most-recent shares denominators imply hindsight risk; original snapshot values/date and construction replication remain unverified
+    denominator_policy: fixed_most_recent_per_stock
+    universe: workbook_15_stocks
+    group_size: 5
+    weighting: equal
+inference:
+  alpha: 0.05
+  hac_lags: null
+  hac_sensitivity_lags: [0, 3, 6, 12]
+forecast:
+  enabled: true
+  initial_train: 48
+  factor_lag: 2
+  rolling_window: 48
+output:
+  directory: outputs
+  processed: data/processed
+  dpi: 320
+  formats: [png, svg]
+retrieval:
+  start: '2020-01-01'
+  end_exclusive: '2026-11-01'
+  ff5_url: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip
+  liquidity_url: https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/liq_data_1962_2025.txt
+verification:
+  directory: data/raw/verification
+  validated_directory: data/validated
+  factor_tolerance: 0.0000000001
+  close_absolute_tolerance: 0.02
+  volume_relative_tolerance: 0.001
+  adjustment_tolerance: 0.000005
+  stock_return_method: cash_reinvestment
+  official_sources:
+    ff5: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip
+    mom: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip
+    bab: https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Betting-Against-Beta-Equity-Factors-Monthly.xlsx
+    qmj: https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Quality-Minus-Junk-Factors-Monthly.xlsx
+    liq: https://faculty.chicagobooth.edu/-/media/faculty/lubos-pastor/data/liq_data_1962_2025.txt

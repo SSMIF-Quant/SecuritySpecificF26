@@ -1,0 +1,37 @@
+source,retrieval_status,http_status,application_status,data_rows,availability_message,retrieved_utc,url
+official_ff5,retrieved,200,,,,2026-11-12T19:16:03.696723+00:00,https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip
+official_mom,retrieved,200,,,,2026-11-12T19:16:03.697044+00:00,https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip
+official_bab,retrieved,200,,,,2026-11-12T19:16:03.697225+00:00,https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Betting-Against-Beta-Equity-Factors-Monthly.xlsx
+official_qmj,retrieved,200,,,,2026-11-12T19:16:03.697406+00:00,https://www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/Quality-Minus-Junk-Factors-Monthly.xlsx
+official_liq,retrieved,200,,,,2026-11-12T19:16:04.156776+00:00,https://faculty.chicagobooth.edu/-/media/faculty/lubos-pastor/data/liq_data_1962_2025.txt
+nasdaq_prices_AAPL,retrieved,200,200.0,1717.0,,2026-11-12T19:16:04.157900+00:00,https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_AAPL,retrieved,200,200.0,84.0,,2026-11-12T19:16:04.538500+00:00,https://api.nasdaq.com/api/quote/AAPL/dividends?assetclass=stocks
+nasdaq_prices_MSFT,retrieved,200,200.0,1717.0,,2026-11-12T19:16:04.609818+00:00,https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_MSFT,retrieved,200,200.0,55.0,,2026-11-12T19:16:04.612721+00:00,https://api.nasdaq.com/api/quote/MSFT/dividends?assetclass=stocks
+nasdaq_prices_NVDA,retrieved,200,200.0,1717.0,,2026-11-12T19:16:04.698195+00:00,https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_NVDA,retrieved,200,200.0,53.0,,2026-11-12T19:16:04.846948+00:00,https://api.nasdaq.com/api/quote/NVDA/dividends?assetclass=stocks
+nasdaq_prices_AMZN,retrieved,200,200.0,1717.0,,2026-11-12T19:16:04.961472+00:00,https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_AMZN,retrieved,200,200.0,0.0,Dividend History information is presently unavailable for this company. This could indicate that the company has never provided a dividend or that a dividend is pending,2026-11-12T19:16:05.126657+00:00,https://api.nasdaq.com/api/quote/AMZN/dividends?assetclass=stocks
+nasdaq_prices_JPM,retrieved,200,200.0,1717.0,,2026-11-12T19:16:05.358142+00:00,https://api.nasdaq.com/api/quote/JPM/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_JPM,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:05.365204+00:00,https://api.nasdaq.com/api/quote/JPM/dividends?assetclass=stocks
+nasdaq_prices_XOM,retrieved,200,200.0,1717.0,,2026-11-12T19:16:05.543239+00:00,https://api.nasdaq.com/api/quote/XOM/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_XOM,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:05.572909+00:00,https://api.nasdaq.com/api/quote/XOM/dividends?assetclass=stocks
+nasdaq_prices_JNJ,retrieved,200,200.0,1717.0,,2026-11-12T19:16:05.678978+00:00,https://api.nasdaq.com/api/quote/JNJ/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_JNJ,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:05.864273+00:00,https://api.nasdaq.com/api/quote/JNJ/dividends?assetclass=stocks
+nasdaq_prices_PG,retrieved,200,200.0,1717.0,,2026-11-12T19:16:06.112289+00:00,https://api.nasdaq.com/api/quote/PG/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_PG,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:06.172790+00:00,https://api.nasdaq.com/api/quote/PG/dividends?assetclass=stocks
+nasdaq_prices_KO,retrieved,200,200.0,1717.0,,2026-11-12T19:16:06.191153+00:00,https://api.nasdaq.com/api/quote/KO/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_KO,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:06.193091+00:00,https://api.nasdaq.com/api/quote/KO/dividends?assetclass=stocks
+nasdaq_prices_CAT,retrieved,200,200.0,1717.0,,2026-11-12T19:16:06.486592+00:00,https://api.nasdaq.com/api/quote/CAT/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_CAT,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:06.520947+00:00,https://api.nasdaq.com/api/quote/CAT/dividends?assetclass=stocks
+nasdaq_prices_DUK,retrieved,200,200.0,1717.0,,2026-11-12T19:16:06.661348+00:00,https://api.nasdaq.com/api/quote/DUK/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_DUK,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:06.768791+00:00,https://api.nasdaq.com/api/quote/DUK/dividends?assetclass=stocks
+nasdaq_prices_NEE,retrieved,200,200.0,1717.0,,2026-11-12T19:16:06.818973+00:00,https://api.nasdaq.com/api/quote/NEE/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_NEE,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:07.118564+00:00,https://api.nasdaq.com/api/quote/NEE/dividends?assetclass=stocks
+nasdaq_prices_EMR,retrieved,200,200.0,1717.0,,2026-11-12T19:16:07.130217+00:00,https://api.nasdaq.com/api/quote/EMR/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_EMR,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:07.365527+00:00,https://api.nasdaq.com/api/quote/EMR/dividends?assetclass=stocks
+nasdaq_prices_ITW,retrieved,200,200.0,1717.0,,2026-11-12T19:16:07.440371+00:00,https://api.nasdaq.com/api/quote/ITW/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_ITW,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:07.649539+00:00,https://api.nasdaq.com/api/quote/ITW/dividends?assetclass=stocks
+nasdaq_prices_CVX,retrieved,200,200.0,1717.0,,2026-11-12T19:16:07.670697+00:00,https://api.nasdaq.com/api/quote/CVX/historical?assetclass=stocks&fromdate=2020-01-01&todate=2026-11-01&limit=9999
+nasdaq_dividends_CVX,retrieved,200,200.0,0.0,Dividend History for Non-Nasdaq symbols is not available,2026-11-12T19:16:07.776620+00:00,https://api.nasdaq.com/api/quote/CVX/dividends?assetclass=stocks
+massive_access,unavailable,401,,,,2026-11-12T19:16:07.984951+00:00,https://api.massive.com/v2/aggs/ticker/CVX/range/1/day/2020-01-01/2020-01-31?adjusted=true

@@ -1,0 +1,17 @@
+{
+  "python": "3.13.7",
+  "packages": {
+    "pandas": "2.3.2",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2",
+    "statsmodels": "0.14.5",
+    "matplotlib": "3.10.6",
+    "seaborn": "0.13.2",
+    "openpyxl": "3.1.5",
+    "pytest": "8.4.2",
+    "PyYAML": "6.0.3",
+    "requests": "2.32.5",
+    "yfinance": "0.2.66"
+  },
+  "config_sha256": "9174adeb4215968af31b6bc81f201aa8d6141f3a7bc3aca77cc7cff84e916561"
+}

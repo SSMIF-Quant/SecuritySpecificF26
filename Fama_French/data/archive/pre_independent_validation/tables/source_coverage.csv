@@ -1,0 +1,11 @@
+source,field,start,end,rows,observations,missing,absent_months,duplicates,units
+FF5,Mkt_RF,1963-07,2026-09,759,759,0,,0,decimal return
+FF5,SMB,1963-07,2026-09,759,759,0,,0,decimal return
+FF5,HML,1963-07,2026-09,759,759,0,,0,decimal return
+FF5,RMW,1963-07,2026-09,759,759,0,,0,decimal return
+FF5,CMA,1963-07,2026-09,759,759,0,,0,decimal return
+FF5,RF,1963-07,2026-09,759,759,0,,0,decimal return
+BAB,BAB,1930-12,2026-08,1149,1149,0,,0,decimal return
+QMJ,QMJ,1957-07,2026-08,830,830,0,,0,decimal return
+MOM,MOM,1927-01,2026-09,1197,1197,0,,0,decimal return
+LIQ,LIQ,1968-01,2025-12,761,696,65,,0,decimal return

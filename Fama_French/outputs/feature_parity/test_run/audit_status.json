@@ -1,0 +1,123 @@
+{
+  "workbook_sha256": "4446882b53dfeba74f6d3e40cabe93a6ff3dbcc5ea98805e7ff0c36758b24445",
+  "tur_status": "Requires investigation",
+  "tur_cross_stock_enabled": false,
+  "tur_cached_exploratory_enabled": true,
+  "tur_units": "Turnover sorting signal is dimensionless; TUR is a portfolio return spread. Stored decimal scale retained for replication; construction unverified.",
+  "tur_user_provenance": {
+    "evidence_type": "user clarification; not independently verified",
+    "statement": "turnover was calculated using total volumes from excel stockhistory divided by shares outstanding from yfinance",
+    "intended_measure": "lagged turnover-sorted long-short portfolio return",
+    "clarification": "User confirms rank all 15 stocks by previous-month volume/shares outstanding; current-month equal-weighted top-five returns minus bottom-five returns. Each stock used its most recent yfinance shares-outstanding value as a fixed denominator across history. Original values and retrieval date are not supplied.",
+    "denominator_policy_reported": "one most-recent shares-outstanding value per stock reused across history",
+    "point_in_time_validated": false,
+    "hindsight_risk": "If the snapshot postdates historical portfolio formation, rankings use future information; one-month volume lag does not fix this.",
+    "stock_scope_reported": "15-stock workbook universe",
+    "transformation_reported": "previous-month turnover ranks; current-month high-minus-low portfolio return",
+    "group_size": 5,
+    "weighting": "equal within each leg",
+    "numerator_reported_source": "Excel STOCKHISTORY total share volume",
+    "denominator_reported_source": "yfinance shares outstanding",
+    "base_ratio_units": "dimensionless shares traded / shares outstanding used only for sorting",
+    "factor_units": "return spread; stored decimal scale supported by numerical regression replication but independent construction not verified",
+    "unresolved": [
+      "Saved shares-outstanding observations and portfolio memberships",
+      "Whether stock returns used price or total returns and exact tie handling",
+      "Original 15 fixed shares values and snapshot retrieval date for exact legacy reconstruction",
+      "Separate point-in-time historical shares data for a valid robustness construction",
+      "Consistent split basis for volume and shares outstanding"
+    ],
+    "independently_validated": false,
+    "cross_stock_enabled": false
+  },
+  "tur_primary_n": 71,
+  "tur_constant_denominator_growth_check": {
+    "n": 78,
+    "matches_within_four_decimal_rounding": 0,
+    "max_absolute_difference": 1.9554512737508347,
+    "interpretation": "SUPERSEDED: user confirms portfolio return spread, not CVX turnover growth. This diagnostic does not assess the confirmed factor."
+  },
+  "tur_available_n": 78,
+  "tur_first": "2020-02",
+  "tur_last": "2026-07",
+  "summary_failures": [
+    {
+      "model": "FF5 + TUR",
+      "metric": "r2",
+      "recomputed": 0.6352126370114486,
+      "stored": 0.6351882,
+      "error": 2.4437011448608104e-05,
+      "tolerance": 5e-08,
+      "passed": false
+    },
+    {
+      "model": "FF5 + TUR",
+      "metric": "adj_r2",
+      "recomputed": 0.6010138217312719,
+      "stored": 0.6009862,
+      "error": 2.762173127190959e-05,
+      "tolerance": 5e-08,
+      "passed": false
+    },
+    {
+      "model": "FF5 + TUR",
+      "metric": "alpha",
+      "recomputed": -0.01590695104437224,
+      "stored": -0.0159054,
+      "error": -1.551044372240934e-06,
+      "tolerance": 5e-08,
+      "passed": false
+    },
+    {
+      "model": "FF5 + TUR",
+      "metric": "delta_r2",
+      "recomputed": 0.0554554963833811,
+      "stored": 0.0554303,
+      "error": 2.5196383381095866e-05,
+      "tolerance": 5e-07,
+      "passed": false
+    },
+    {
+      "model": "FF5 + TUR",
+      "metric": "nested_f_p",
+      "recomputed": 0.0027183024230583823,
+      "stored": 0.0027251,
+      "error": -6.797576941617537e-06,
+      "tolerance": 5e-07,
+      "passed": false
+    }
+  ],
+  "M9": "FF5 + MOM + BAB + QMJ + LIQ + original VOL",
+  "M10": "FF5 + MOM + BAB + QMJ + LIQ + target-specific leave-one-out VOL",
+  "test_families": "Original75, revised75, joint135 and M10 coefficient150 unchanged. No TUR hypotheses added.",
+  "tur_result": {
+    "n": 71,
+    "baseline_n": 71,
+    "start": "2020-02",
+    "end": "2025-12",
+    "factors": "Mkt_RF,SMB,HML,RMW,CMA,TUR",
+    "k": 6,
+    "r2": 0.6352126370114486,
+    "adj_r2": 0.6010138217312719,
+    "alpha": -0.01590695104437224,
+    "alpha_p": 0.04741877773974223,
+    "alpha_hac_p": 0.011977194426739064,
+    "residual_std": 0.058260461359728684,
+    "residual_sample_std": 0.05570765616813496,
+    "delta_r2": 0.0554554963833811,
+    "delta_adj_r2": 0.053583054901045424,
+    "baseline_r2": 0.5797571406280675,
+    "baseline_adj_r2": 0.5474307668302265,
+    "nested_f": 9.729371487706315,
+    "nested_f_p": 0.0027183024230583823,
+    "nested_df": 1,
+    "hac_wald_chi2": 14.65493530209376,
+    "hac_wald_p": 0.00012909616982992943,
+    "hac_wald_df": 1,
+    "hac_lags": 3,
+    "aic": -195.56238904375846,
+    "bic": -179.72362990446925,
+    "df_resid": 64,
+    "condition_number": 57.099546532628295
+  }
+}
